@@ -1,0 +1,11 @@
+# Private material never goes to GitHub
+private/
+hub.local.json
+assets/hub-data.private.js
+.claude/settings.local.json
+
+.DS_Store
+Thumbs.db
+~$*
+exports/
+node_modules/

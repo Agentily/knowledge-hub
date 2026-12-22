@@ -1,0 +1,10 @@
+{
+  "name": "Knowledge hub",
+  "appearance": "dark",
+  "topics": [
+    { "id": "integrations", "name": "Integrations" },
+    { "id": "release-management", "name": "Release management" },
+    { "id": "data-quality", "name": "Data quality" },
+    { "id": "ways-of-working", "name": "Ways of working" }
+  ]
+}

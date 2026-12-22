@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "path": "../my-recording-summaries", "type": "recording" },
+    { "path": "../my-notes", "type": "note" },
+    { "path": "../my-html-documents", "type": "doc" }
+  ]
+}
